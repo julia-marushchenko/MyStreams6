@@ -1,6 +1,7 @@
 /**
  *  Java program to summarise all numbers from ArrayList using streams.
  */
+
 package com.mystreams;
 
 import java.util.ArrayList;
